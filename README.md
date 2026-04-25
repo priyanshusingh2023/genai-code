@@ -52,14 +52,12 @@ Create a `.claude/settings.json` file in your project root (or global `~/.claude
 ```json
 {
     "$schema": "https://json.schemastore.org/claude-code-settings.json",
-    "apiKeyHelper": "echo 'gemma-proxy-key'",
     "env": {
-        "ANTHROPIC_API_KEY": "gemma-proxy-key",
+        "ANTHROPIC_AUTH_TOKEN": "sk-my-local-proxy-key",
         "ANTHROPIC_BASE_URL": "http://localhost:8000",
         "ANTHROPIC_MODEL": "gemma-4-26b-a4b-it",
         "ANTHROPIC_SMALL_FAST_MODEL": "gemma-4-26b-a4b-it"
-    },
-    "model": "gemma-4-26b-a4b-it"
+    }
 }
 ```
 
